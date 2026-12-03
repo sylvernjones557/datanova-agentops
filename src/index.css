@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-deep-purple: #421C70;
+  --color-primary-purple: #58259A;
+  --color-secondary-purple: #7134AC;
+  --color-dark-purple: #301052;
+  --color-lime-accent: #E3EF70;
+  --color-soft-lavender: #F0E8FA;
+  --color-muted-lavender: #BDA9D4;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #301052;
+    background-color: #F0E8FA;
+  }
+
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}

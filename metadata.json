@@ -1,0 +1,8 @@
+{
+  "name": "DATA NOVA — Event Command Centre",
+  "description": "Project presentation event management, QR registration, PPT collection, and judge evaluation platform for DATA NOVA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
